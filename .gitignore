@@ -1,0 +1,27 @@
+# Build output
+miniweb
+*.o
+*.a
+*.so
+
+# Logs
+logs/*.log
+
+# Temporary and editor files
+*.save
+*.bak
+*~
+*.swp
+*.swo
+
+# Core dumps
+core
+core.*
+
+# IDE files
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
